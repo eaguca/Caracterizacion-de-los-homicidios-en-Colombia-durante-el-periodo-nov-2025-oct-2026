@@ -24,7 +24,15 @@ El formato de cada entrada debe ser el siguiente:
 
 ## Inicio de changelog
 
-### 2026-11_26
+### 2026-12-03
+
+#### Agregado
+- Se adjunta el archivo `03_indicadores.ipynb` al directorio `notebooks`.
+- Se agrega la tabla de indicadores al `README.md` principal.
+- En la elaboración de los indicacores se le pedió ayuda a Gemini para ajustar el código.
+
+
+### 2026-11-26
 
 #### Agregado
 - Se adjunta la bases de datos limpia `datos/limpios/HOMICIDIOS_limpio.csv`.
