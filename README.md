@@ -48,6 +48,14 @@ donde:
 
 - $T_m^{anterior}$ :  total de víctimas por municipio \(m\) del 1 de noviembre de 2024 al 31 de octubre de 2025.
 
+| Indicador | Valor | Fórmula | Población | Periodo | Comprobado con |
+|---|---|---|---|---|---|
+| Total de víctimas de homicidio por municipio | 17 víctimas | municipios distintos con víctimas de homicidio | víctimas de homicidio en Colombia | 2025-11-01 a 2026-10-01 | PENDIENTE |
+| Total de víctimas de homicidio en Abejorral | 17 Víctimas | Se suman el total de víctimas de homicidio en Abejorral | Municipio de Abejorral | 2025-11-01 a 2026-10-01 | SQL (SUM de CANTIDAD para Abejorral) |
+| Participación de Abejorral en homicidios nacionales | 0,12 % | (Víctimas Abejorral ÷ Víctimas Nacionales) × 100 | Municipio de Abejorral frente a Colombia | 2025-11-01 a 2026-10-31 | SQL (Suma Abejorral / Suma Nacional * 100) |
+| Variación de homicidios en Abejorral | 183,33 % | ((Víctimas Periodo Actual − Víctimas Periodo Anterior) ÷ Víctimas Periodo Anterior) × 100 | Municipio de Abejorral | 2025-11-01 a 2026-10-31 frente al periodo anterior equivalente | SQL (Variación porcentual de Abejorral entre periodos) |
+
+
 ### 7. Fuera de alcance
 En este proyecto no tendremos en cuenta la hora del homicidio ni los datos sensibles de la víctima y el victimario.
 
